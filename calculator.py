@@ -1,7 +1,8 @@
 # Simple calculator program
 # Keeps running until the user decides to quit
 
-while True:
+running = True
+while running:
     print("\n--- Simple Calculator ---")
 
     # Get the first number — keep asking if input is invalid
@@ -48,6 +49,7 @@ while True:
         again = input("Do you want to calculate again? (yes/no): ").strip().lower()
         if again == "no":
             print("Goodbye!")
+            running = False  # tells the outer loop to stop
             break
         elif again == "yes":
             break
