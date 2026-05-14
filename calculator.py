@@ -19,7 +19,13 @@ while True:
             break
         except ValueError:
             print("That's not a valid number. Please try again.")
-    # TODO: get operation from user (Task 3)
+    # Ask the user which operation to perform
+    while True:
+        operation = input("Choose operation — add or subtract: ").strip().lower()
+        if operation in ("add", "subtract"):
+            break  # valid choice, exit the loop
+        else:
+            print("Please type 'add' or 'subtract'.")
     # TODO: show result (Task 4)
 
     # Ask if the user wants to go again
