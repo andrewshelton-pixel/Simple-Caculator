@@ -37,10 +37,19 @@ while True:
         symbol = "-"
 
     # Display the result
-    print(f"Result: {num1} {symbol} {num2} = {result}")
+    # Show as a whole number if there's no decimal part (e.g. 3 not 3.0)
+    def fmt(n):
+        return int(n) if n == int(n) else n
 
-    # Ask if the user wants to go again
-    again = input("Do you want to calculate again? (yes/no): ").strip().lower()
-    if again == "no":
-        print("Goodbye!")
-        break
+    print(f"Result: {fmt(num1)} {symbol} {fmt(num2)} = {fmt(result)}")
+
+    # Ask if the user wants to go again — keep asking until they say yes or no
+    while True:
+        again = input("Do you want to calculate again? (yes/no): ").strip().lower()
+        if again == "no":
+            print("Goodbye!")
+            break
+        elif again == "yes":
+            break
+        else:
+            print("Please type 'yes' or 'no'.")
