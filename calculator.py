@@ -19,6 +19,7 @@ while True:
             break
         except ValueError:
             print("That's not a valid number. Please try again.")
+
     # Ask the user which operation to perform
     while True:
         operation = input("Choose operation — add or subtract: ").strip().lower()
@@ -26,6 +27,7 @@ while True:
             break  # valid choice, exit the loop
         else:
             print("Please type 'add' or 'subtract'.")
+
     # Perform the calculation
     if operation == "add":
         result = num1 + num2
