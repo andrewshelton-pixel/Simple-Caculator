@@ -26,7 +26,16 @@ while True:
             break  # valid choice, exit the loop
         else:
             print("Please type 'add' or 'subtract'.")
-    # TODO: show result (Task 4)
+    # Perform the calculation
+    if operation == "add":
+        result = num1 + num2
+        symbol = "+"
+    else:
+        result = num1 - num2
+        symbol = "-"
+
+    # Display the result
+    print(f"Result: {num1} {symbol} {num2} = {result}")
 
     # Ask if the user wants to go again
     again = input("Do you want to calculate again? (yes/no): ").strip().lower()
